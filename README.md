@@ -307,7 +307,7 @@ By combining Python-based data cleaning and exploratory analysis with Power BI m
 ---
 ## Author
 
-**Anas Alfuraydi**
+**Alugonda Shruthik**
 
 - Portfolio: [https://github.com/shruthik06/](https://github.com/shruthik06/)
 - LinkedIn: [Alugonda Shruthik](https://www.linkedin.com/in/anas-adnan/)
